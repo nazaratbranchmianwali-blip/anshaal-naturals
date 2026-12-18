@@ -1,0 +1,6 @@
+{
+  "name": "ANSHAAL NATURALS",
+  "description": "Organic, homemade pure spices and authentic Khewra Himalayan pink salt shipped across Pakistan and worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
